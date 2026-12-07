@@ -120,10 +120,10 @@
     { y: 'ETH3D BP-0.5 (%)', lim: [1.75, 0.42], ticks: [0.5, 1.0, 1.5], pts: {
       'StereoViT-L': [97, 0.64, 0, -18, 'middle'], 'StereoViT-M': [41, 0.68, 0, 28, 'middle'],
       'WAFT-Stereo-L': [150, 0.97, -14, -6, 'end'], 'S2M2-XL': [160, 1.03, -14, 18, 'end'],
-      'NBS': [323, 0.71, -14, 5, 'end'], 'FoundationStereo': [469, 1.56, 14, 5, 'start'] } },
+      'NBS': [91, 0.71, -14, 12, 'end'], 'FoundationStereo': [469, 1.56, 14, 5, 'start'] } },
     { y: 'Middlebury BP-4 (%)', lim: [3.0, 1.2], ticks: [1.5, 2.0, 2.5], pts: {
       'StereoViT-L': [97, 1.52, 0, -18, 'middle'], 'S2M2-XL': [160, 1.63, 14, 16, 'start'],
-      'NBS': [323, 1.73, -14, 5, 'end'], 'WAFT-Stereo-L': [150, 2.15, 14, 5, 'start'], 'FoundationStereo': [469, 2.72, 14, 5, 'start'] } },
+      'NBS': [91, 1.73, 14, 5, 'start'], 'WAFT-Stereo-L': [150, 2.15, 14, 5, 'start'], 'FoundationStereo': [469, 2.72, 14, 5, 'start'] } },
     { y: 'KITTI 2012 BP-3 (%)', lim: [1.5, 0.68], ticks: [0.8, 1.0, 1.2, 1.4], pts: {
       'StereoViT-L': [97, 0.78, 0, -18, 'middle'], 'StereoViT-M': [41, 0.84, 0, 28, 'middle'],
       'WAFT-Stereo-L': [150, 0.95, -14, 5, 'end'], 'BridgeDepth': [97, 1.03, 14, 5, 'start'],
@@ -332,9 +332,9 @@
       if (fine) {
         const tip = mk('div', 'teaser-tip', box);
         const PTS = [  // marker centres in the figure (px) and the PANELS entry they show
-          [0, 'StereoViT-L', 487, 80], [0, 'StereoViT-M', 628, 97], [0, 'NBS', 294, 104], [0, 'WAFT-Stereo-L', 420, 172],
-          [0, 'S2M2-XL', 408, 187], [0, 'FoundationStereo', 234, 322], [1, 'StereoViT-L', 488, 480], [1, 'S2M2-XL', 409, 500],
-          [1, 'NBS', 295, 519], [1, 'WAFT-Stereo-L', 420, 598], [1, 'FoundationStereo', 234, 706]];
+          [0, 'NBS', 501, 105], [0, 'StereoViT-L', 487, 80], [0, 'StereoViT-M', 628, 97], [0, 'WAFT-Stereo-L', 420, 172],
+          [0, 'S2M2-XL', 408, 187], [0, 'FoundationStereo', 234, 322], [1, 'NBS', 501, 520], [1, 'StereoViT-L', 488, 480], [1, 'S2M2-XL', 409, 500],
+          [1, 'WAFT-Stereo-L', 420, 598], [1, 'FoundationStereo', 234, 706]];
         PTS.forEach(([p, name, x, y]) => {
           const pan = PANELS[p], v = pan.pts[name], ours = name.startsWith('StereoViT'), r = ours ? 24 : 19;
           const s = mk('span', 'tp' + (ours ? ' ours' : ''), plot.a);
